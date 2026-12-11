@@ -1,0 +1,27 @@
+# Zib Zib Interpreter
+
+A variation of the brainfuck programming langauge created in Python.
+
+# Zib Zib Instructions
+
+zib - Start Loop
+ZIB - End Loop
+Zib - Go to the left block
+ziB - Go to the right block
+zIB - Decrement block value
+ZIb - Increment block value
+zIb - Print current block
+
+# Usage
+
+Add execute permitin
+
+```bash
+chmod +x zibzib.py
+```
+
+Then run it:
+
+```bash
+zibzib.py hellozib.zib
+```
