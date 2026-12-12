@@ -1,5 +1,7 @@
 # Zib Zib Interpreter
 
+![Screenshot](images/zibzib.jpg)
+
 A variation of the brainfuck programming langauge created in Python.
 
 # Zib Zib Instructions
