@@ -115,12 +115,15 @@ class Interpreter:
 if __name__ == "__main__":
 
     args = sys.argv
+    file_to_run = ""
 
-    if len(args) < 2:
-        print(f"Incorrect usage: {args[0]} command needs an argument. Please run:\n{args[0]} filename")
-        exit(1)
+    if len(args) >= 2:
+        file_to_run = args[1]
 
-    zib_interpreter = Interpreter("hellozib.zib")
+    else:
+        file_to_run = input("Enter file path: ")
+
+    zib_interpreter = Interpreter(file_to_run)
 
     try:
         zib_interpreter.read_source()
