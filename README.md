@@ -27,7 +27,7 @@ exit - Exit Live Interpreter
 ```
 # Usage
 
-Add execute permitin
+Add execute permition:
 
 ```bash
 chmod +x zibzib.py
