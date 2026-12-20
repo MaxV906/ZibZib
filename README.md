@@ -15,15 +15,15 @@ ZIb - Increment block value
 ZiB - Print current block
 zIb - User Input
 ```
-# Live Interpreter exclusive commands:
+# Live Interpreter exclusive commands (not case sensitive):
 ```
-ptr -> Print Pointer Position
-mmb -> Print Block Value
-rst -> Reset Memory
-rsc -> Reset Code
-pci -> Print Code Instructions
-run -> Run the program
-exit -> Exit Live Interpreter
+ptr - Print Pointer Position
+mmb - Print Block Value
+rst - Reset Memory
+rsc - Reset Code
+pci - Print Code Instructions
+run - Run the program
+exit - Exit Live Interpreter
 ```
 # Usage
 
