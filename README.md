@@ -12,7 +12,18 @@ Zib - Go to the left block
 ziB - Go to the right block
 zIB - Decrement block value
 ZIb - Increment block value
-zIb - Print current block
+ZiB - Print current block
+zIb - User Input
+```
+# Live Interpreter exclusive commands:
+```
+ptr -> Print Pointer Position
+mmb -> Print Block Value
+rst -> Reset Memory
+rsc -> Reset Code
+pci -> Print Code Instructions
+run -> Run the program
+exit -> Exit Live Interpreter
 ```
 # Usage
 
